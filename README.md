@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="nike-running-lab-dashboard.png" width="100%">
+</p>
 # Nike Running Lab Dashboard
 
 ## Dashboard Preview
